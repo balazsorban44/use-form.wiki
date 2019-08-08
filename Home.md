@@ -27,4 +27,6 @@ This is the documentation of `another-use-form-hook` v3.
 #### name
 #### validators
 #### <a name="use-form-submit"></a>submit
+See: [submit](#form-provider-submit)
 #### <a name="use-form-onNotify"></a>onNotify
+See: [onNotify](#form-provider-onNotify)
