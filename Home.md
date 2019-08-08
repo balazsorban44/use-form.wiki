@@ -6,25 +6,25 @@ This is the documentation of `another-use-form-hook` v3.
     - [children](#children)
     - [initialState](#initialState)
     - [validators](#validators)
-    - [submit](#submit)
+    - [submit](#form-provider-submit)
     - [onNotify](#onNotify)
 - [useForm](#useForm)
   - [parameters](#parameters)
     - [name](#name)
     - [validators](#validators)
-    - [submit](#submit)
-    - [onNotify](#onNotify)
+    - [submit](#use-form-submit)
+    - [onNotify](#use-form-onNotify)
 
 ## FormProvider
 ### props
 #### children
 #### initialState
 #### validators
-#### submit
-#### onNotify
+#### <a name="form-provider-submit"></a>submit
+#### onNotify <a name="form-provider-onNotify"></a>
 ## useForm
 ### parameters
 #### name
 #### validators
-#### submit
-#### onNotify
+#### <a name="use-form-submit"></a>submit
+#### <a name="use-form-onNotify"></a>onNotify
