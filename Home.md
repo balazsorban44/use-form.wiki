@@ -30,5 +30,3 @@ See: [onNotify](#form-provider-onNotify)
 This is the function that gets executed when you call `handleSubmit`.
 You can define it either globally as a prop of FormProvider, 
 or provide it as a parameter of [useForm](#useForm).
-
-#### onNotify <a name="form-provider-onNotify"></a>
