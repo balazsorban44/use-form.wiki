@@ -1,20 +1,6 @@
 # Documentation (🚧 WIP)
 This is the documentation of `another-use-form-hook` v3.
 
-- [FormProvider](#FormProvider)
-  - [props](#props)
-    - [children](#children)
-    - [initialState](#initialState)
-    - [validators](#form-provider-validators)
-    - [submit](#form-provider-submit)
-    - [onNotify](#onNotify)
-- [useForm](#useForm)
-  - [parameters](#parameters)
-    - [name](#name)
-    - [validators](#use-form-validators)
-    - [submit](#use-form-submit)
-    - [onNotify](#use-form-onNotify)
-
 ## FormProvider
 ### props
 #### children
