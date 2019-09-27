@@ -22,9 +22,3 @@ This is the documentation of `another-use-form-hook` v3.
 #### <a name="form-provider-validators"></a>validators
 #### <a name="form-provider-onSubmit"></a>onSubmit
 #### <a name="form-provider-onNotify"></a>onNotify
-```ts
-({name: string, fields: FormFields, notify: NotifyCallback, setLoading: LoadingCallback }) => void
-```
-This is the function that gets executed when you call `handleSubmit`.
-You can define it either globally as a prop of FormProvider, 
-or provide it as a parameter of [useForm](#useForm).
