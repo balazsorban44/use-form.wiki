@@ -1,4 +1,3 @@
-# Documentation (🚧 WIP)
 This is the documentation of `another-use-form-hook` v3.
 
 ## useForm
