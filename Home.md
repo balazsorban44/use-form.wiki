@@ -9,7 +9,13 @@ This is the documentation of `another-use-form-hook` v3.
 See: [submit](#form-provider-submit)
 #### <a name="use-form-onNotify"></a>onNotify
 See: [onNotify](#form-provider-onNotify)
-
+### return
+#### <a name="return-name"></a>name
+#### fields
+#### handleChange
+#### handleSubmit
+#### loading
+#### inputs
 
 ## FormProvider
 ### props
