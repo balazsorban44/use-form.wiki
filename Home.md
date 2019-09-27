@@ -1,6 +1,16 @@
 # Documentation (🚧 WIP)
 This is the documentation of `another-use-form-hook` v3.
 
+## useForm
+### parameters
+#### name
+#### <a name="use-form-validators"></a>validators
+#### <a name="use-form-submit"></a>submit
+See: [submit](#form-provider-submit)
+#### <a name="use-form-onNotify"></a>onNotify
+See: [onNotify](#form-provider-onNotify)
+
+
 ## FormProvider
 ### props
 #### children
@@ -15,11 +25,3 @@ You can define it either globally as a prop of FormProvider,
 or provide it as a parameter of (useForm)[#useForm].
 
 #### onNotify <a name="form-provider-onNotify"></a>
-## useForm
-### parameters
-#### name
-#### <a name="use-form-validators"></a>validators
-#### <a name="use-form-submit"></a>submit
-See: [submit](#form-provider-submit)
-#### <a name="use-form-onNotify"></a>onNotify
-See: [onNotify](#form-provider-onNotify)
