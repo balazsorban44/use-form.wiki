@@ -3,7 +3,7 @@
     - [name](#name)
     - [initialState](#initialState)
     - [validators](#use-form-validators)
-    - [onSubmit](#use-form-onSsubmit)
+    - [onSubmit](#use-form-onSubmit)
     - [onNotify](#use-form-onNotify)
   - [return](#return)
     - [name](#return-name)
