@@ -6,9 +6,7 @@ This is the documentation of `another-use-form-hook` v3.
 #### initialState
 #### <a name="use-form-validators"></a>validators
 #### <a name="use-form-onSubmit"></a>onSubmit
-See: [onSubmit](#form-provider-onSubmit)
 #### <a name="use-form-onNotify"></a>onNotify
-See: [onNotify](#form-provider-onNotify)
 ### return
 #### <a name="return-name"></a>name
 #### fields
